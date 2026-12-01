@@ -390,7 +390,7 @@ SELECT SUBSTR('It is nice today',5) "Substring with bytes" FROM DUAL;
 
 === `substrb` function
 function: intercept string function, intercept in bytes, support parameters: varchar2, number/varchar2, number, number, the test cases are as follows:
-Intercept the string starting with the fifth byte in 'It's nice today' and then onwards:
+Return the substring of `It is nice today` from byte 5 to the end:
 
 ```
 SELECT SUBSTRB('It is nice today',5) "Substring with bytes" FROM DUAL;
@@ -400,7 +400,7 @@ SELECT SUBSTRB('It is nice today',5) "Substring with bytes" FROM DUAL;
 (1 row)
 ```
 
-Intercept the string in 'It is nice today' starting with the fifth byte and ending with the eighth byte:
+Return an 8-byte substring of `It is nice today` starting at byte 5:
 
 ```
 SELECT SUBSTRB('It is nice today',5,8) "Substring with bytes" FROM DUAL;

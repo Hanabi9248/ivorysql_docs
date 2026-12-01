@@ -400,10 +400,10 @@ SELECT SUBSTRB('今天天气很好',5) "Substring with bytes" FROM DUAL;
 (1 row)
 ```
 
-截取’今天天气很好’中从第五个字节开始，第八个字节结束的字符串：
+从 `今天天气很好` 的第 5 个字节开始，截取长度为 8 个字节的子串：
 
 ```
-SELECT SUBSTRB('今天天气很好',5，8) "Substring with bytes" FROM DUAL;
+SELECT SUBSTRB('今天天气很好',5,8) "Substring with bytes" FROM DUAL;
  Substring with bytes
 ----------------------
    天气
